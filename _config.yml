@@ -7,7 +7,7 @@ description: > # description of the site (multiple lines allowed)
 
 permalink: /:slug
 
-#theme: moonwalk # if you are using GitHub Pages, change it to remote_theme: abhinavs/moonwalk
+theme: moonwalk # if you are using GitHub Pages, change it to remote_theme: abhinavs/moonwalk
 # remote_theme: abhinavs/moonwalk
 
 theme_config:
