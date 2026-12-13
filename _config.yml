@@ -41,3 +41,4 @@ sass:
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-remote-theme
