@@ -1,0 +1,39 @@
+navbar_entries:
+  - title: about
+    url: about
+
+  - title: playbook
+    url: playbook
+
+  - title: tags
+    url: tags
+  
+  - title: github
+    url: https://github.com/Goofball554
+
+playbook_entries:
+  - title: Try Every X Challenge
+    url: lesson-1
+    desc: Are you someone that likes routine? Looking for ways to ease yourself into a brand new world?
+
+  - title: Do Things Badly, On Purpose
+    url: lesson-2
+    desc: For when you just need a little confidence boost
+
+  - title: Reinvent the Wheel
+    url: lesson-3
+    desc: In front of you are a large rock, a wooden dowel, and a chiselling tool, time to figure it out!
+
+  - title: Doom Scroll Detox
+    url: lesson-4
+    desc: A principle for when it feels like the whole world is falling apart around you
+
+  - title: What If?
+    url: lesson-5
+    desc: A big question with big answers - what if something you depend on vanished overnight?
+
+  - title: Cat Pics
+    url: cats
+    desc: I needed something to fill out the last box, please enjoy these pics of my cat
+
+footer_entries:
